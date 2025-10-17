@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мужчины - THE MAISON</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="lol.css">
+</head>
+<body>
+    <!-- Decorative Background Elements -->
+    <div class="bg-decoration">
+        <div class="bg-blob bg-blob-1"></div>
+        <div class="bg-blob bg-blob-2"></div>
+    </div>
+
+    <!-- Header -->
+    <header id="header" class="luxury-header">
+        <div class="header-content">
+            <div class="header-left">
+                <button class="icon-btn" id="menuBtn" title="Меню">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="header-logo-wrapper">
+                <svg class="sparkle-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="12 2 15 8.5 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 9 8.5 12 2"></polygon>
+                </svg>
+                <a href="index.html" class="header-logo">THE MAISON</a>
+                <svg class="sparkle-icon sparkle-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="12 2 15 8.5 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 9 8.5 12 2"></polygon>
+                </svg>
+            </div>
+
+            <div class="header-right">
+                <button class="icon-btn contact-btn">
+                    <span class="btn-text">Связаться</span>
+                </button>
+                <button class="icon-btn" title="Избранное">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn" title="Профиль">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn" title="Корзина">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-badge" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <!-- Sidebar Menu -->
+    <div class="sidebar-menu" id="sidebarMenu">
+        <button class="menu-close" id="menuClose">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+            <span>Закрыть</span>
+        </button>
+
+        <nav class="menu-nav">
+            <div class="menu-category">
+                <a href="women.html" class="menu-link menu-parent">Женщины</a>
+                <div class="menu-submenu">
+                    <a href="women.html#outerwear" class="menu-sublink">Верхняя одежда</a>
+                    <a href="women.html#pants" class="menu-sublink">Брюки</a>
+                    <a href="women.html#dresses" class="menu-sublink">Платья</a>
+                    <a href="women.html#jeans" class="menu-sublink">Джинсы</a>
+                    <a href="women.html#blouses" class="menu-sublink">Блузы и рубашки</a>
+                    <a href="women.html#knitwear" class="menu-sublink">Трикотаж и свитеры</a>
+                    <a href="women.html#tops" class="menu-sublink">Топы</a>
+                    <a href="women.html#skirts" class="menu-sublink">Юбки</a>
+                    <a href="women.html#shoes" class="menu-sublink">Обувь</a>
+                    <a href="women.html#bags" class="menu-sublink">Сумки</a>
+                    <a href="women.html#accessories" class="menu-sublink">Аксессуары</a>
+                    <a href="women.html#jewelry" class="menu-sublink">Украшения</a>
+                </div>
+            </div>
+            <a href="men.html" class="menu-link">Мужчины</a>
+            <a href="kids.html" class="menu-link">Дети</a>
+            <a href="gifts.html" class="menu-link">Подарки</a>
+            <a href="index.html#jewelry" class="menu-link">Ювелирные украшения</a>
+            <a href="index.html#watches" class="menu-link">Часы</a>
+            <a href="index.html#tailoring" class="menu-link">Индивидуальный пошив</a>
+            <a href="index.html#stylist" class="menu-link">Услуги стилиста</a>
+            <a href="index.html#about" class="menu-link">О нас</a>
+        </nav>
+
+        <div class="menu-footer">
+            <p>Нужна помощь?</p>
+            <button class="menu-support-btn" id="supportBtn">Написать в чат</button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="luxury-main">
+        <section class="luxury-capsule">
+            <div class="capsule-header">
+                <p class="capsule-subtitle">КОЛЛЕКЦИЯ</p>
+                <h2 class="capsule-main-title">Мужчины</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="luxury-products-grid">
+                <div class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="m1">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&h=800&fit=crop&q=95" alt="Мужская коллекция" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Классический костюм</h3>
+                        <p class="product-brand">PREMIUM COLLECTION</p>
+                        <p class="product-price">250 000 ₽</p>
+                    </div>
+                </div>
+
+                <div class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="m2">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?w=800&h=800&fit=crop&q=95" alt="Рубашка" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Деловая рубашка</h3>
+                        <p class="product-brand">LUXURY LINE</p>
+                        <p class="product-price">45 000 ₽</p>
+                    </div>
+                </div>
+
+                <div class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="m3">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=800&h=800&fit=crop&q=95" alt="Пальто" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Классическое пальто</h3>
+                        <p class="product-brand">PREMIUM COLLECTION</p>
+                        <p class="product-price">180 000 ₽</p>
+                    </div>
+                </div>
+
+                <div class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="m4">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://images.unsplash.com/photo-1542272454315-7f6363c0e4c6?w=800&h=800&fit=crop&q=95" alt="Обувь" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Кожаные туфли</h3>
+                        <p class="product-brand">LUXURY LINE</p>
+                        <p class="product-price">95 000 ₽</p>
+                    </div>
+                </div>
+
+                <div class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="m5">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://images.unsplash.com/photo-1611312449412-6cefac5dc3e4?w=800&h=800&fit=crop&q=95" alt="Брюки" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Брюки классические</h3>
+                        <p class="product-brand">PREMIUM COLLECTION</p>
+                        <p class="product-price">65 000 ₽</p>
+                    </div>
+                </div>
+
+                <div class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="m6">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://images.unsplash.com/photo-1614676471928-2ed0ad1061a4?w=800&h=800&fit=crop&q=95" alt="Свитер" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Кашемировый свитер</h3>
+                        <p class="product-brand">LUXURY LINE</p>
+                        <p class="product-price">85 000 ₽</p>
+                    </div>
+                </div>
+
+                <div class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="m7">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&h=800&fit=crop&q=95" alt="Аксессуары" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Кожаный ремень</h3>
+                        <p class="product-brand">PREMIUM COLLECTION</p>
+                        <p class="product-price">35 000 ₽</p>
+                    </div>
+                </div>
+
+                <div class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="m8">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://images.unsplash.com/photo-1622445275463-afa2ab738c34?w=800&h=800&fit=crop&q=95" alt="Куртка" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Кожаная куртка</h3>
+                        <p class="product-brand">LUXURY LINE</p>
+                        <p class="product-price">320 000 ₽</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="luxury-footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="women.html">Женщины</a>
+                <a href="men.html">Мужчины</a>
+                <a href="kids.html">Дети</a>
+                <a href="gifts.html">Подарки</a>
+            </div>
+            <div class="footer-contact">
+                <p>Связаться с нами:</p>
+                <a href="https://t.me/lalatopie" target="_blank" class="footer-telegram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.654-.64.135-.954l11.566-4.458c.538-.196 1.006.128.832.941z"/>
+                    </svg>
+                    @lalatopie
+                </a>
+            </div>
+            <p class="footer-copy">© 2025 THE MAISON - Luxury Fashion & Leather Goods</p>
+        </div>
+    </footer>
+
+    <!-- AI Stylist Chat -->
+    <div class="chat-overlay" id="chatOverlay"></div>
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-header">
+            <div class="chat-header-content">
+                <h3>AI Стилист THE MAISON</h3>
+                <p class="chat-subtitle">Персональный помощник по стилю</p>
+            </div>
+            <button class="chat-close" id="chatClose">×</button>
+        </div>
+        <div class="chat-vpn-notice">
+            ⚠️ Для работы чата необходим VPN
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="chat-message chat-bot">
+                <p>Здравствуйте! Я ваш персональный AI-стилист. Помогу подобрать идеальный образ, посоветую что купить или расскажу о трендах. Чем могу помочь?</p>
+            </div>
+        </div>
+        <div class="chat-input-wrapper">
+            <input type="text" class="chat-input" id="chatInput" placeholder="Спросите о стиле, трендах или подборе образа...">
+            <button class="chat-send" id="chatSend">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </div>
+        <div class="chat-loading" id="chatLoading" style="display: none;">
+            <div class="loading-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Корзина</h3>
+            <button class="cart-close" id="cartClose">×</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Корзина пуста</p>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span>Итого:</span>
+                <span id="cartTotal">0 ₽</span>
+            </div>
+            <button class="checkout-btn">Оформить заказ</button>
+        </div>
+    </div>
+
+    <!-- Chat Notification Popup -->
+    <div class="chat-notification" id="chatNotification">
+        <div class="notification-content">
+            <div class="notification-icon">💬</div>
+            <div class="notification-text">
+                <strong>Попробуйте AI-стилиста!</strong>
+                <p>Получите персональные советы по стилю</p>
+            </div>
+            <button class="notification-close" id="notificationClose">×</button>
+        </div>
+    </div>
+
+    <script src="true.js"></script>
+</body>
+</html>

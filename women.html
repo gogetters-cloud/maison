@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Женщины - THE MAISON</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="lol.css">
+</head>
+<body>
+    <!-- Decorative Background Elements -->
+    <div class="bg-decoration">
+        <div class="bg-blob bg-blob-1"></div>
+        <div class="bg-blob bg-blob-2"></div>
+    </div>
+
+    <!-- Header -->
+    <header id="header" class="luxury-header">
+        <div class="header-content">
+            <!-- Left Side -->
+            <div class="header-left">
+                <button class="icon-btn" id="menuBtn" title="Меню">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Center Logo -->
+            <div class="header-logo-wrapper">
+                <svg class="sparkle-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="12 2 15 8.5 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 9 8.5 12 2"></polygon>
+                </svg>
+                <a href="index.html" class="header-logo">THE MAISON</a>
+                <svg class="sparkle-icon sparkle-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="12 2 15 8.5 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 9 8.5 12 2"></polygon>
+                </svg>
+            </div>
+
+            <!-- Right Side -->
+            <div class="header-right">
+                <button class="icon-btn contact-btn">
+                    <span class="btn-text">Связаться</span>
+                </button>
+                <button class="icon-btn" title="Избранное">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn" title="Профиль">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn" title="Корзина">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-badge" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <!-- Sidebar Menu -->
+    <div class="sidebar-menu" id="sidebarMenu">
+        <button class="menu-close" id="menuClose">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+            <span>Закрыть</span>
+        </button>
+
+        <nav class="menu-nav">
+            <a href="women.html" class="menu-link">Женщины</a>
+            <a href="gifts.html" class="menu-link">Подарки</a>
+            <a href="#stylist" class="menu-link menu-coming-soon">
+                Услуги стилиста
+                <span class="coming-soon-badge">Coming Soon</span>
+            </a>
+            <a href="#about" class="menu-link menu-about">О нас</a>
+        </nav>
+
+        <!-- About Section in Menu -->
+        <div class="menu-about-section" id="aboutSection" style="display: none;">
+            <h4 class="about-title">О The Maison</h4>
+            <p class="about-text">Мы — молодой стартап, где встречаются мода и технологии. Наша миссия — сделать российский люкс доступным и вдохновляющим через инновации в персонализации и AI-стилистике. Мы верим, что каждый заслуживает уникальный стиль, созданный с душой и интеллектом.</p>
+        </div>
+
+        <div class="menu-footer">
+            <p>Нужна помощь?</p>
+            <button class="menu-support-btn" id="supportBtn">Написать в чат</button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="luxury-main">
+        <section class="luxury-capsule">
+            <div class="capsule-header">
+                <p class="capsule-subtitle">КОЛЛЕКЦИЯ</p>
+                <h2 class="capsule-main-title">Женщины</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="luxury-products-grid">
+                <!-- Товары из капсул -->
+                <!-- Горная роскошь -->
+                <a href="https://yana.ru/yana-shoes/kazaki-iz-svetlo-golubogo-denima-15-18-07-004-550/" target="_blank" rel="noopener noreferrer" class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="1">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://yana.ru/upload/iblock/6c3/btr89fos04y5azv4gjw94p31hgyrvoiy.jpg" alt="Казаки" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Казаки из светло-голубого денима</h3>
+                        <p class="product-price">139 000 ₽</p>
+                    </div>
+                </a>
+
+                <a href="https://ulyanasergeenko.com/shop/2055/zhaket-95" target="_blank" rel="noopener noreferrer" class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="2">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://ulyanasergeenko.com/media/product1/Sergeenko_06_10_00276_K9PCthL.png" alt="Жакет" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Жакет</h3>
+                        <p class="product-price">600 000 ₽</p>
+                    </div>
+                </a>
+
+                <a href="https://namelazz.com/verkhniaia-odezhda/zhaket-ukorochennyi-so-stoikoi-chernyi-ct201301/" target="_blank" rel="noopener noreferrer" class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="3">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://cdn.namelazz.com/media/cache/68/a2/68a25f70b854995dd4019410cf5b06cd.jpg" alt="Жакет укороченный" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Жакет укороченный со стойкой</h3>
+                        <p class="product-price">34 900 ₽</p>
+                    </div>
+                </a>
+
+                <a href="https://yana.ru/fashion/dzhinsy-iz-khlopka-shirokie-golubogo-tsveta-yana-jeans-dekor-perya-dj090101-0013-000550-df-25/" target="_blank" rel="noopener noreferrer" class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="4">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://yana.ru/upload/iblock/9ef/tcuthpnani3woq3y8196r67v7hq3xxqk/DJ090101.0013.000550.DF.25_1.jpg" alt="Джинсы с перьями" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Джинсы с перьями</h3>
+                        <p class="product-price">390 000 ₽</p>
+                    </div>
+                </a>
+
+                <!-- Городской шик -->
+                <a href="https://yaninacouture.com/shop/yubki/0-2672/" target="_blank" rel="noopener noreferrer" class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="5">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://yaninacouture.com/upload/resize_cache/iblock/797/1025_816_1/3tound3vlqwjj060jg3zvlvz9grda7t7.jpg" alt="Юбка из пайеток" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Черная юбка из пайеток с аппликацией «цветок»</h3>
+                        <p class="product-price">152 000 ₽</p>
+                    </div>
+                </a>
+
+                <a href="https://ulyanasergeenko.com/shop/1995/iubka-164" target="_blank" rel="noopener noreferrer" class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="6">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://ulyanasergeenko.com/media/product1/OTV248539%20(1)_HLDfkXN.png" alt="Юбка" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Юбка</h3>
+                        <p class="product-price">250 000 ₽</p>
+                    </div>
+                </a>
+
+                <a href="https://therozie.com/product/drapirovannaya-yubka-midi-iz-lake" target="_blank" rel="noopener noreferrer" class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="7">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://static.insales-cdn.com/r/imUrEipRA_0/rs:fit:1000:1000:1/plain/images/products/1/1671/708126343/RC22F045D060.jpg@jpg" alt="Драпированная юбка" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Драпированная юбка-миди из лаке</h3>
+                        <p class="product-price">18 000 ₽</p>
+                    </div>
+                </a>
+
+                <a href="https://alinecollection.ru/product/bluzka-s-galstukom-v-polosku/" target="_blank" rel="noopener noreferrer" class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="8">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://alinecollection.ru/wp-content/uploads/2025/08/img_0202-scaled.jpeg" alt="Блузка с галстуком в полоску" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Блузка с галстуком в полоску</h3>
+                        <p class="product-price">19 500 ₽</p>
+                    </div>
+                </a>
+
+                <!-- Вечерний шик -->
+                <a href="https://therozie.com/product/top-korsetnogo-tipa-iz-kruzheva-b3828a" target="_blank" rel="noopener noreferrer" class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="9">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://static.insales-cdn.com/r/KJCSNP7S4R8/rs:fit:1000:1000:1/plain/images/products/1/3927/1012043607/RC24F013TP001.jpg@jpg" alt="Топ корсетного типа из пайеток" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Топ корсетного типа из пайеток ассиметричного кроя</h3>
+                        <p class="product-price">16 500 ₽</p>
+                    </div>
+                </a>
+
+                <a href="https://therozie.com/product/top-korsetnogo-tipa-iz-ekokozhi" target="_blank" rel="noopener noreferrer" class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="11">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://static.insales-cdn.com/r/cTVYsOdFxiA/rs:fit:1000:1000:1/plain/images/products/1/8187/1011974139/RC24F047TP016.jpg@jpg" alt="Топ корсетного типа из экокожи" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Топ корсетного типа из экокожи</h3>
+                        <p class="product-price">18 000 ₽</p>
+                    </div>
+                </a>
+
+                <a href="https://therozie.com/product/asimmetrichnaya-yubka-midi-iz-satina" target="_blank" rel="noopener noreferrer" class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="15">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://static.insales-cdn.com/r/wSOBbz0Sn74/rs:fit:1000:1000:1/plain/images/products/1/2289/2155497713/Rasario_16.06.20253323.jpg@jpg" alt="Асимметричная юбка миди" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Асимметричная юбка миди из вискозы</h3>
+                        <p class="product-price">17 500 ₽</p>
+                    </div>
+                </a>
+
+                <a href="https://therozie.com/product/zhaket-iz-kostyumnoy-tkani" target="_blank" rel="noopener noreferrer" class="luxury-product-card">
+                    <div class="product-image-container">
+                        <button class="favorite-btn" data-id="17">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="https://static.insales-cdn.com/r/VQyAt3seSSw/rs:fit:1000:1000:1/plain/images/products/1/5618/1012045298/RC24F074BZ020.jpg@jpg" alt="Жакет из костюмной ткани" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Жакет из костюмной ткани</h3>
+                        <p class="product-price">27 000 ₽</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="luxury-footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="women.html">Женщины</a>
+                <a href="men.html">Мужчины</a>
+                <a href="kids.html">Дети</a>
+                <a href="gifts.html">Подарки</a>
+            </div>
+            <div class="footer-contact">
+                <p>Связаться с нами:</p>
+                <a href="https://t.me/lalatopie" target="_blank" class="footer-telegram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.654-.64.135-.954l11.566-4.458c.538-.196 1.006.128.832.941z"/>
+                    </svg>
+                    @lalatopie
+                </a>
+            </div>
+            <p class="footer-copy">© 2025 THE MAISON - Luxury Fashion & Leather Goods</p>
+        </div>
+    </footer>
+
+    <!-- AI Stylist Chat -->
+    <div class="chat-overlay" id="chatOverlay"></div>
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-header">
+            <div class="chat-header-content">
+                <h3>AI Стилист THE MAISON</h3>
+                <p class="chat-subtitle">Персональный помощник по стилю</p>
+            </div>
+            <button class="chat-close" id="chatClose">×</button>
+        </div>
+        <div class="chat-vpn-notice">
+            ⚠️ Для работы чата необходим VPN
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="chat-message chat-bot">
+                <p>Здравствуйте! Я ваш персональный AI-стилист. Помогу подобрать идеальный образ, посоветую что купить или расскажу о трендах. Чем могу помочь?</p>
+            </div>
+        </div>
+        <div class="chat-input-wrapper">
+            <input type="text" class="chat-input" id="chatInput" placeholder="Спросите о стиле, трендах или подборе образа...">
+            <button class="chat-send" id="chatSend">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </div>
+        <div class="chat-loading" id="chatLoading" style="display: none;">
+            <div class="loading-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Корзина</h3>
+            <button class="cart-close" id="cartClose">×</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Корзина пуста</p>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span>Итого:</span>
+                <span id="cartTotal">0 ₽</span>
+            </div>
+            <button class="checkout-btn">Оформить заказ</button>
+        </div>
+    </div>
+
+    <!-- Chat Notification Popup -->
+    <div class="chat-notification" id="chatNotification">
+        <div class="notification-content">
+            <div class="notification-icon">💬</div>
+            <div class="notification-text">
+                <strong>Попробуйте AI-стилиста!</strong>
+                <p>Получите персональные советы по стилю</p>
+            </div>
+            <button class="notification-close" id="notificationClose">×</button>
+        </div>
+    </div>
+
+    <script src="true.js"></script>
+</body>
+</html>
